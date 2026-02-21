@@ -1,5 +1,7 @@
 # 🖼️ AI Image Sorter
 
+*Created by [Mert Güneş](http://mertgunes.com/)* 🚀
+
 An AI-powered image categorization tool that automatically sorts your images into meaningful categories using **Ollama** and the **Moondream** vision model. Simply drop your images into the `input` folder and let the AI do the rest.
 
 ## ✨ Features
@@ -31,7 +33,7 @@ ollama pull moondream
 ### 2. Clone & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-image-sorter.git
+git clone https://github.com/gunesmert67/ai-image-sorter.git
 cd ai-image-sorter
 ```
 
@@ -57,7 +59,7 @@ run_sorter.bat
 
 Your sorted images will be in the `output/` folder, organized by category:
 
-```
+```text
 output/
 ├── Animals/
 ├── Animation/
@@ -83,13 +85,13 @@ output/
 
 Categories have different scoring weights to handle ambiguity:
 
-| Priority | Category | Example Keywords | Max Weight |
-|----------|----------|-----------------|------------|
-| 🔴 Highest | NSFW_Likely | nude, bikini, lingerie | 35 |
-| 🟠 High | Animation | anime, cartoon, manga | 35 |
-| 🟡 Medium | Meme_Text | screenshot, meme, tweet | 35 |
-| 🟢 Standard | Food, Animals, Books | food, cat, book | 15 |
-| 🔵 Base | Human, Nature, Tech | person, landscape, car | 8 |
+| Priority   | Category             | Example Keywords       | Max Weight |
+| ---------- | -------------------- | ---------------------- | ---------- |
+| 🔴 Highest | NSFW_Likely          | nude, bikini, lingerie | 35         |
+| 🟠 High    | Animation            | anime, cartoon, manga  | 35         |
+| 🟡 Medium  | Meme_Text            | screenshot, meme, tweet| 35         |
+| 🟢 Standard| Food, Animals, Books | food, cat, book        | 15         |
+| 🔵 Base    | Human, Nature, Tech  | person, landscape, car | 8          |
 
 ## ⚙️ Configuration
 
@@ -119,3 +121,10 @@ Contributions are welcome! Feel free to:
 3. Commit your changes (`git commit -m 'Add new category'`)
 4. Push to the branch (`git push origin feature/new-category`)
 5. Open a Pull Request
+
+## 👤 Author
+
+Mert Güneş
+
+- 🌐 Portfolio: [mertgunes.com](http://mertgunes.com/)
+- 💻 GitHub: [@gunesmert67](https://github.com/gunesmert67)
