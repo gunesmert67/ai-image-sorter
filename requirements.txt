@@ -1,0 +1,8 @@
+# AI Image Sorter - Requirements
+#
+# This project uses only Python standard libraries.
+# No pip packages are required.
+#
+# External requirement:
+#   - Ollama (https://ollama.com) must be installed and running
+#   - Moondream model: ollama pull moondream

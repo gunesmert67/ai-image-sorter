@@ -1,0 +1,29 @@
+# Input/Output directories (users place their own images here)
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+
+# Debug & test files
+debug.py
+debug_log.txt
+debug_moondream.txt
+analyze_failures.py
+analysis_log.txt
+test_strategy.py
+prompt_test.txt
+
+# n8n workflow (contains local paths)
+workflow.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
